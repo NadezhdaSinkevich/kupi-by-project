@@ -20,3 +20,6 @@
 *   **Сборка проекта:** Apache Maven
 *   **Контроль версий:** Git
 *   **Работа с запросами:** Postman
+
+## Отчет о проделанной работе
+https://drive.google.com/drive/folders/18j3wVdC1DHrarTITcIRkCZ15yq0ZRzU3?usp=sharing
